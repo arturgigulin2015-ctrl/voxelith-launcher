@@ -1,4 +1,4 @@
-# Version 0.1.1 is not fully tested
+# Version 0.1.2 is not fully tested
 
 This is an early test version. It may have bugs.
 
